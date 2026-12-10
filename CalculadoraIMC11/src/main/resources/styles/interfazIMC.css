@@ -1,0 +1,130 @@
+.root {
+    -fx-background-color: #F3F7F8;
+    -fx-font-family: "Segoe UI", "Arial";
+}
+.encabezado {
+    -fx-background-color: linear-gradient(to right, #103C46, #176B68);
+    -fx-padding: 28 38 26 38;
+}
+.eyebrow, .seccion-kicker {
+    -fx-font-size: 10px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #74D7C5;
+}
+.titulo {
+    -fx-font-size: 30px;
+    -fx-font-weight: bold;
+    -fx-text-fill: white;
+}
+.subtitulo {
+    -fx-font-size: 13px;
+    -fx-text-fill: #D5E9E8;
+}
+.contenido {
+    -fx-padding: 25 30 18 30;
+    -fx-alignment: TOP_CENTER;
+}
+.tarjeta {
+    -fx-background-color: white;
+    -fx-background-radius: 16;
+    -fx-border-color: #E1EAEB;
+    -fx-border-radius: 16;
+    -fx-border-width: 1;
+    -fx-padding: 22;
+    -fx-effect: dropshadow(gaussian, rgba(19, 54, 60, 0.07), 16, 0.12, 0, 4);
+}
+.entrada { -fx-pref-width: 355; }
+.columna-derecha { -fx-pref-width: 355; }
+.titulo-tarjeta {
+    -fx-font-size: 19px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #173D43;
+}
+.ayuda {
+    -fx-font-size: 12px;
+    -fx-text-fill: #718589;
+    -fx-wrap-text: true;
+}
+.etiqueta {
+    -fx-font-size: 13px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #294B50;
+}
+.campo-texto {
+    -fx-background-color: #F7FAFA;
+    -fx-background-radius: 9;
+    -fx-border-color: #D9E5E5;
+    -fx-border-radius: 9;
+    -fx-border-width: 1;
+    -fx-font-size: 14px;
+    -fx-text-fill: #183D43;
+    -fx-prompt-text-fill: #9AABAE;
+    -fx-padding: 12 13;
+}
+.campo-texto:focused {
+    -fx-background-color: white;
+    -fx-border-color: #269B8C;
+    -fx-effect: dropshadow(gaussian, rgba(38, 155, 140, 0.15), 8, 0.1, 0, 1);
+}
+.botones { -fx-padding: 5 0 0 0; }
+.boton-calcular, .boton-limpiar {
+    -fx-background-radius: 9;
+    -fx-font-size: 13px;
+    -fx-font-weight: bold;
+    -fx-padding: 13 14;
+    -fx-cursor: hand;
+}
+.boton-calcular {
+    -fx-background-color: #167D73;
+    -fx-text-fill: white;
+}
+.boton-calcular:hover { -fx-background-color: #11685F; }
+.boton-limpiar {
+    -fx-background-color: #EAF1F1;
+    -fx-text-fill: #31565A;
+}
+.boton-limpiar:hover { -fx-background-color: #DCE9E8; }
+.nota {
+    -fx-font-size: 10.5px;
+    -fx-text-fill: #87999B;
+    -fx-wrap-text: true;
+}
+.resultado-card {
+    -fx-background-color: linear-gradient(to bottom right, #E7F6F2, #F5FBF9);
+    -fx-border-color: #D2EBE4;
+    -fx-min-height: 185;
+}
+.resultado {
+    -fx-font-size: 29px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #126B61;
+}
+.clasificacion {
+    -fx-font-size: 16px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #244D4D;
+}
+.resultado-ayuda { -fx-padding: 2 0 0 0; }
+.rangos-card { -fx-spacing: 10; }
+.rango-fila {
+    -fx-background-color: #F6F9F9;
+    -fx-background-radius: 8;
+    -fx-padding: 11 12;
+    -fx-alignment: CENTER_LEFT;
+}
+.rango-nombre {
+    -fx-font-size: 12px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #34565A;
+}
+.rango-valor {
+    -fx-font-size: 11px;
+    -fx-text-fill: #718589;
+}
+.pie {
+    -fx-padding: 0 32 18 32;
+}
+.pie-texto {
+    -fx-font-size: 10.5px;
+    -fx-text-fill: #91A1A3;
+}

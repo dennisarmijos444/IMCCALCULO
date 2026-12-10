@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.Region?>
+<?import javafx.scene.layout.VBox?>
+
+<VBox xmlns="http://javafx.com/javafx/21"
+      xmlns:fx="http://javafx.com/fxml/1"
+      fx:controller="calculadoraimc.controller.interfaz.ControllerInterfaz"
+      stylesheets="@../styles/interfazIMC.css"
+      styleClass="root"
+      prefWidth="820.0" prefHeight="650.0"
+      minWidth="820.0" minHeight="650.0"
+      spacing="0">
+
+    <VBox styleClass="encabezado" spacing="8">
+        <Label text="BIENESTAR Y SALUD" styleClass="eyebrow"/>
+        <Label text="Calculadora de IMC" styleClass="titulo"/>
+        <Label text="Conoce tu Índice de Masa Corporal de forma rápida y sencilla."
+               styleClass="subtitulo"/>
+    </VBox>
+
+    <HBox styleClass="contenido" spacing="22">
+        <VBox styleClass="tarjeta entrada" spacing="16" HBox.hgrow="ALWAYS">
+            <VBox spacing="5">
+                <Label text="CALCULA TU IMC" styleClass="seccion-kicker"/>
+                <Label text="Ingresa tus datos" styleClass="titulo-tarjeta"/>
+                <Label text="Utiliza tu peso en kilogramos y tu estatura en metros."
+                       styleClass="ayuda"/>
+            </VBox>
+
+            <VBox spacing="7">
+                <Label text="Peso (kg)" styleClass="etiqueta"/>
+                <TextField fx:id="campoPeso" promptText="Ejemplo: 70"
+                           styleClass="campo-texto"/>
+            </VBox>
+
+            <VBox spacing="7">
+                <Label text="Estatura (m)" styleClass="etiqueta"/>
+                <TextField fx:id="campoEstatura" promptText="Ejemplo: 1.75"
+                           styleClass="campo-texto"/>
+            </VBox>
+
+            <HBox styleClass="botones" spacing="10">
+                <Button text="Calcular IMC" onAction="#onCalcularIMC"
+                        styleClass="boton-calcular" maxWidth="Infinity"
+                        HBox.hgrow="ALWAYS"/>
+                <Button text="Limpiar" onAction="#onLimpiarCampos"
+                        styleClass="boton-limpiar" maxWidth="Infinity"
+                        HBox.hgrow="ALWAYS"/>
+            </HBox>
+
+            <Region VBox.vgrow="ALWAYS"/>
+            <Label text="Consejo: escribe los decimales con punto o coma."
+                   styleClass="nota"/>
+        </VBox>
+
+        <VBox styleClass="columna-derecha" spacing="16" HBox.hgrow="ALWAYS">
+            <VBox styleClass="tarjeta resultado-card" spacing="12">
+                <Label text="TU RESULTADO" styleClass="seccion-kicker"/>
+                <Label fx:id="etiquetaResultado" text="Tu IMC aparecerá aquí"
+                       styleClass="resultado"/>
+                <Label fx:id="etiquetaClasificacion" text="Clasificación: ---"
+                       styleClass="clasificacion"/>
+                <Label text="El resultado es una referencia general para adultos."
+                       styleClass="ayuda resultado-ayuda"/>
+            </VBox>
+
+            <VBox styleClass="tarjeta rangos-card" spacing="12">
+                <Label text="GUÍA DE REFERENCIA" styleClass="seccion-kicker"/>
+                <Label text="Rangos generales de IMC" styleClass="titulo-tarjeta"/>
+                <HBox styleClass="rango-fila">
+                    <Label text="Bajo peso" styleClass="rango-nombre"/>
+                    <Region HBox.hgrow="ALWAYS"/>
+                    <Label text="Menor de 18.5" styleClass="rango-valor"/>
+                </HBox>
+                <HBox styleClass="rango-fila">
+                    <Label text="Peso normal" styleClass="rango-nombre"/>
+                    <Region HBox.hgrow="ALWAYS"/>
+                    <Label text="18.5 – 24.9" styleClass="rango-valor"/>
+                </HBox>
+                <HBox styleClass="rango-fila">
+                    <Label text="Sobrepeso" styleClass="rango-nombre"/>
+                    <Region HBox.hgrow="ALWAYS"/>
+                    <Label text="25.0 – 29.9" styleClass="rango-valor"/>
+                </HBox>
+                <HBox styleClass="rango-fila">
+                    <Label text="Obesidad" styleClass="rango-nombre"/>
+                    <Region HBox.hgrow="ALWAYS"/>
+                    <Label text="30.0 o más" styleClass="rango-valor"/>
+                </HBox>
+            </VBox>
+        </VBox>
+    </HBox>
+
+    <HBox styleClass="pie" alignment="CENTER_LEFT">
+        <Label text="Tu salud es importante. Utiliza este cálculo como orientación."
+               styleClass="pie-texto"/>
+    </HBox>
+</VBox>
